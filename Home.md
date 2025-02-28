@@ -784,20 +784,18 @@ sftp.remoteDir=Uploads/
 
 e.g.
 ```java
-@TargetEnv("app_sit1.properties")
-@RunWith(ZeroCodeUnitRunner.class)
-public class GitHubHelloWorldTest {
+public class VerifySftpUpload {
 
-   @Test
-   @Scenario("screening_tests/test_happy_flow.yml")
-   public void testHappyFlow(){
-   }
+    @Test
+    @Scenario("verify_sftp_upload/verify_log_is_uploaded_to_sftp.json")
+    public void verifyUpload() throws Exception {
+    }
 
-   @Test
-   @Scenario("screening_tests/test_negative_flow.yml")
-   public void testNegativeFlow(){
-   }
-
+    @AfterClass
+    public static void afterTests() {
+        System.out.println("Uploading logs to SFTP...");
+        SFTPLogUploader.uploadLogFile(); 
+    }
 }
 ```
 
