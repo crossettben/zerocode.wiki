@@ -57,8 +57,9 @@ Developer Guide
 * [YAML and JSON Slice And Dice - Solved](#yaml-and-json-slice-and-dice)
 * [Inspired by and credits](#inspired-by)
 * [References, Discussions and articles](#references-discussions-and-articles)
-* [Excluding environment from tests](#Exclude-Environment-from-Tests)
-* [Uploading Results to External SFTP Location](#Exclude-Environment-from-Tests)
+* [Excluding Environment from Tests](#Exclude-Environment-from-Tests)
+* [Modify Output Log File Location](#Modify-Output-Log-File-Location)
+* [Upload Results to SFTP Location](#Upload-Results-To-SFTP-Location)
 
 Introduction
 ===
@@ -719,6 +720,40 @@ e.g.
 ```
 
 Exclude Environment from Tests
+===
+When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
+Which means, for a given scenario, you just need to write `one` scenario and multiple CSV rows of input/output data nicely arranged to validate the Chatbot APIs.
+
+e.g.
+
+```
+"parameterized": {
+    "csvSource": [
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
+        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
+    ]
+}
+```
+
+Modify Output Log File Location
+===
+When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
+Which means, for a given scenario, you just need to write `one` scenario and multiple CSV rows of input/output data nicely arranged to validate the Chatbot APIs.
+
+e.g.
+
+```
+"parameterized": {
+    "csvSource": [
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
+        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
+    ]
+}
+```
+
+Upload Results to SFTP Location
 ===
 When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
 Which means, for a given scenario, you just need to write `one` scenario and multiple CSV rows of input/output data nicely arranged to validate the Chatbot APIs.
