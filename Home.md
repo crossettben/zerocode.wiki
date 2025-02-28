@@ -57,6 +57,7 @@ Developer Guide
 * [YAML and JSON Slice And Dice - Solved](#yaml-and-json-slice-and-dice)
 * [Inspired by and credits](#inspired-by)
 * [References, Discussions and articles](#references-discussions-and-articles)
+* [Uploading Results to External SFTP Location](#chatbot-validation)
 
 Introduction
 ===
