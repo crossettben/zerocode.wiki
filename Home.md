@@ -57,7 +57,8 @@ Developer Guide
 * [YAML and JSON Slice And Dice - Solved](#yaml-and-json-slice-and-dice)
 * [Inspired by and credits](#inspired-by)
 * [References, Discussions and articles](#references-discussions-and-articles)
-* [Uploading Results to External SFTP Location](#chatbot-validation)
+* [Excluding environment from tests](#Exclude-Environment-from-Tests)
+* [Uploading Results to External SFTP Location](#Exclude-Environment-from-Tests)
 
 Introduction
 ===
@@ -701,6 +702,23 @@ See [Wiki - Charset in response](https://github.com/authorjapps/zerocode/wiki/Ch
 Also the framework enables you to override this behaviour/handling by overriding method `createCharsetResponse` in the class `BasicHttpClient.java`. See an example in the working code example of HelloWorld repo.
 
 Chatbot Validation
+===
+When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
+Which means, for a given scenario, you just need to write `one` scenario and multiple CSV rows of input/output data nicely arranged to validate the Chatbot APIs.
+
+e.g.
+
+```
+"parameterized": {
+    "csvSource": [
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
+        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
+        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
+    ]
+}
+```
+
+Exclude Environment from Tests
 ===
 When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
 Which means, for a given scenario, you just need to write `one` scenario and multiple CSV rows of input/output data nicely arranged to validate the Chatbot APIs.
