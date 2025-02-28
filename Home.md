@@ -749,7 +749,7 @@ e.g.
     ]
 }
 ```
-
+logfile.location=target/logs/zerocode-581-output.log
 Modify Output Log File Location
 ===
 When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
@@ -757,14 +757,11 @@ Which means, for a given scenario, you just need to write `one` scenario and mul
 
 e.g.
 
-```
-"parameterized": {
-    "csvSource": [
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
-        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
-    ]
-}
+```properties
+              "logback.properties"
+              --------------------------------
+logfile.location=target/logs/zerocode-581-output.log
+
 ```
 
 Upload Results to SFTP Location
