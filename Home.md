@@ -774,14 +774,15 @@ Which means, for a given scenario, you just need to write `one` scenario and mul
 
 e.g.
 
-```
-"parameterized": {
-    "csvSource": [
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
-        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
-    ]
-}
+```properties
+              "config.properties"
+              --------------------------------
+sftp.host=[Host Address]
+sftp.port=22
+sftp.user=[Username]
+sftp.password=[SFTP Password]
+sftp.remoteDir=Uploads/
+
 ```
 
 Python DSL
