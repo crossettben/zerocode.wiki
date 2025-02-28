@@ -782,6 +782,25 @@ sftp.remoteDir=Uploads/
 
 ```
 
+e.g.
+```java
+@TargetEnv("app_sit1.properties")
+@RunWith(ZeroCodeUnitRunner.class)
+public class GitHubHelloWorldTest {
+
+   @Test
+   @Scenario("screening_tests/test_happy_flow.yml")
+   public void testHappyFlow(){
+   }
+
+   @Test
+   @Scenario("screening_tests/test_negative_flow.yml")
+   public void testNegativeFlow(){
+   }
+
+}
+```
+
 Python DSL
 ===
 If you are looking for simillar REST API validation DSL in Python using YAML/JSON,
