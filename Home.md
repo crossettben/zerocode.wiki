@@ -749,7 +749,7 @@ e.g.
     ]
 }
 ```
-logfile.location=target/logs/zerocode-581-output.log
+
 Modify Output Log File Location
 ===
 When you have series of questions and answers to be validated, you can arrange them in a CSV format and drive a test.
