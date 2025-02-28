@@ -727,11 +727,25 @@ Which means, for a given scenario, you just need to write `one` scenario and mul
 e.g.
 
 ```
-"parameterized": {
-    "csvSource": [
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Red,   RAM(16 or 32GB),    32,       2000 USD",
-        "What do you want to buy?,  Laptop, Color(Red or Blue)?,    Blue,  RAM(16 or 32GB),    16,       1500 USD",
-        "What do you want to buy?,  Mouse,  Color(Black or White)?, White, Wired or Wireless?, Wireless, 100 USD"
+"{
+    "scenarioName": "GIVEN- this 'verify_same_environment' step is to be excluded, WHEN- I invoke GET, THEN- the test step will not execute when the user passes 'Denv=ProductionTestCase' via command line",
+    "steps": [
+        {
+            "name": "verify_same_environment",
+            "url": "/users/octocat",
+            "method": "GET",
+            "request": {
+            },
+            "verify": {
+                "status": 200,
+                "body": {
+                    "login" : "octocat",
+                    "id" : 583231,
+                    "type" : "User"
+                }
+            },
+            "excludeEnvironment": "Production"
+        }
     ]
 }
 ```
